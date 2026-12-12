@@ -2,16 +2,16 @@
 
 > A full-stack **WeChat mini-program + Node.js** health-diet points-incentive platform integrating AI food recognition, health assessment, course learning, and points redemption. It serves four roles — user, agent, service provider, and super admin — with differentiated capabilities.
 
-> **Developer**: Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd. · Feiyang Qiyuan R&D Center
+> **Developer**: Jinjiang Hongqizhi Information Consulting Studio · Feiyang R&D Center
 > **Project lead**: Wu Cihong
 
 ---
 
 ## 🌐 Brand & Official Site
 
-Maintained by **Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd. · Feiyang Qiyuan R&D Center**.
+Maintained by **Jinjiang Hongqizhi Information Consulting Studio · Feiyang R&D Center**.
 
-- 🏠 **Official site**: [https://www.klai.top](https://www.klai.top) — Feihongzhi klAI · Quanzhou manufacturing-AI service provider
+- 🏠 **Official site**: [https://www.klai.top](https://www.klai.top) — Hongqizhi klAI · Quanzhou manufacturing-AI service provider
 - 📦 **Open-source matrix**: [https://www.klai.top/opensource.html](https://www.klai.top/opensource.html)
 - 🤖 **Enterprise AI platform**: [https://www.klai.top/enterprise.html](https://www.klai.top/enterprise.html)
 
@@ -295,12 +295,12 @@ Create `.env` in `server/`. Key items:
 
 ## 🤝 Community Support
 
-Stay tuned to Feihongzhi klAI for the latest open-source updates and tutorials.
+Stay tuned to Hongqizhi klAI for the latest open-source updates and tutorials.
 
-*Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd. · Feiyang Qiyuan R&D Center · Lead: Wu Cihong*
+*Jinjiang Hongqizhi Information Consulting Studio · Feiyang R&D Center · Lead: Wu Cihong*
 
 ## License
 
 This project is open-sourced under the **Apache License 2.0** — see [LICENSE](LICENSE).
 
-Copyright © 2026 Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd. · Feiyang Qiyuan R&D Center. All rights reserved.
+Copyright © 2026 Jinjiang Hongqizhi Information Consulting Studio · Feiyang R&D Center. All rights reserved.
